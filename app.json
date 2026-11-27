@@ -1,0 +1,33 @@
+{
+  "id": "lubelogger",
+  "recipe": "lubelogger-v1",
+  "version": "1.7.5.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-lubelogger#readme",
+  "official": "https://lubelogger.com/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "LubeLogger",
+      "auth": "LubeLogger contributors",
+      "descript": "Keep vehicle maintenance, mileage, fuel, expenses and service reminders on your NAS.",
+      "important": "Open port 19255 and get the generated admin password from the application data directory.",
+      "release_note": "Initial TOS package for LubeLogger 1.7.5."
+    },
+    "zh-cn": {
+      "name": "LubeLogger",
+      "auth": "LubeLogger 贡献者",
+      "descript": "在 NAS 上记录车辆保养、里程、加油、费用和维修提醒。",
+      "important": "打开 19255 端口，从应用数据目录读取生成的管理员密码。",
+      "release_note": "首次发布 LubeLogger 1.7.5 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "LubeLogger",
+      "auth": "LubeLogger 貢獻者",
+      "descript": "在 NAS 記錄車輛保養、里程、入油、費用和維修提醒。",
+      "important": "開啟 19255 連接埠，從應用程式資料目錄讀取產生的管理員密碼。",
+      "release_note": "首次發佈 LubeLogger 1.7.5 的 TOS 安裝套件。"
+    }
+  }
+}
